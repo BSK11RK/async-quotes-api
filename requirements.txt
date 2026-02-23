@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+python-dotenv
+python-jose
+httpx
+beautifulsoup4
+asyncio
+translate
+pandas
+openpyxl
+matplotlib
