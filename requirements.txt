@@ -1,12 +1,11 @@
 fastapi
-uvicorn
+uvicorn[standard]
 sqlalchemy
 pydantic
 python-dotenv
 python-jose
 httpx
 beautifulsoup4
-asyncio
 translate
 pandas
 openpyxl

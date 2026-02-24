@@ -1,7 +1,53 @@
+# Python
 __pycache__/
 *.pyc
-instance/
+*.pyo
+*.pyd
+
+# Environment
 .env
+venv/
+.env.*
+
+# DB & Runtime
+instance/
 data/
 graphs/
 logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Docker
+*.log# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment
+.env
+venv/
+.env.*
+
+# DB & Runtime
+instance/
+data/
+graphs/
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Docker
+*.log
